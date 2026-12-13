@@ -1,0 +1,43 @@
+# POMODORO PPMS - .gitignore
+
+# Build & portable distribution outputs
+bin/
+obj/
+Publish/
+tests/bin/
+Downloads/
+*.exe
+*.dll
+!lib/sqlite3.dll
+*.pdb
+*.user
+*.suo
+*.cache
+
+# Visual Studio
+.vs/
+*.sln.docstates
+*.userprefs
+
+# SQLite databases & encrypted packages
+**/data/*.db
+**/data/*.db-journal
+**/data/*.db-wal
+**/data/*.db-shm
+*.db
+*.ppme
+
+# Logs
+**/logs/
+*.log
+
+# NuGet & local tooling
+*.nupkg
+.nuget/
+opencode.json
+
+# OS & temporary files
+Thumbs.db
+.DS_Store
+*.tmp
+*.temp

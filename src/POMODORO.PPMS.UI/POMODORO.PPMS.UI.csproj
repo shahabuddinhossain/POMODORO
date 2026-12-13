@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>POMODORO.PPMS.UI</AssemblyName>
+    <RootNamespace>POMODORO.PPMS.UI</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\POMODORO.PPMS.Core\POMODORO.PPMS.Core.csproj" />
+    <ProjectReference Include="..\POMODORO.PPMS.Data\POMODORO.PPMS.Data.csproj" />
+    <ProjectReference Include="..\POMODORO.PPMS.Business\POMODORO.PPMS.Business.csproj" />
+    <ProjectReference Include="..\POMODORO.PPMS.Security\POMODORO.PPMS.Security.csproj" />
+    <ProjectReference Include="..\POMODORO.PPMS.Infrastructure\POMODORO.PPMS.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="app.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

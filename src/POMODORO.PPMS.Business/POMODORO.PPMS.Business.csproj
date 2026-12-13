@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>POMODORO.PPMS.Business</AssemblyName>
+    <RootNamespace>POMODORO.PPMS.Business</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\POMODORO.PPMS.Core\POMODORO.PPMS.Core.csproj" />
+    <ProjectReference Include="..\POMODORO.PPMS.Data\POMODORO.PPMS.Data.csproj" />
+    <ProjectReference Include="..\POMODORO.PPMS.Security\POMODORO.PPMS.Security.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+
+</Project>
